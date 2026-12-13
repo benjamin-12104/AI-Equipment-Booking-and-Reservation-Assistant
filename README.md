@@ -118,6 +118,14 @@ python -m evaluation.evaluator --no-database
 All percentages are calculated from executed results. If `GROQ_API_KEY` or
 `MONGODB_URI` is missing, that section is reported as **not run**.
 
+## Evaluation summary 
+Run at: 2026-12-13T09:08:28.969625+00:00
+ - Conflict detection accuracy: 100.0% (8/8)
+ - Database success rate: 100.0% (9/9)
+ - Intent accuracy: 100.0% (17/17 LLM cases, 10 API calls)
+ - Entity extraction accuracy: 100.0%
+ - Overall (executed cases): 34/34 passed (100.0%)
+
 ## Flow diagram
 
 ```mermaid

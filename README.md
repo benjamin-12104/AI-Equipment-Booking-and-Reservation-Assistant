@@ -66,7 +66,7 @@ Fill in:
 
 ```env
 GROQ_API_KEY=your_groq_key
-GROQ_MODEL=llama-3.3-70b-versatile
+GROQ_MODEL=openai/gpt-oss-120b
 MONGODB_URI=mongodb+srv://USER:PASSWORD@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
 DATABASE_NAME=equipment_booking_db
 APP_TIMEZONE=UTC
